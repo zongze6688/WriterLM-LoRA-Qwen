@@ -7,6 +7,7 @@ This project contains two LoRA fine-tuning setups for elegant Chinese writing. B
 - `LoRA-WriterQwen/` uses a longer dialogue dataset to produce richer expansions and incorporate poetic quotes.
 
 Base model: `Qwen/Qwen2.5-7B`
+**all the fine-tuned models are in github!!!!!**
 
 ## Generation Examples
 
